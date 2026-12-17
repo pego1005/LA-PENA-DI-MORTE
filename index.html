@@ -1,0 +1,447 @@
+
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#11110f">
+  <meta name="description" content="Un documentario interattivo sulla pena di morte: storia, giustizia e diritti umani.">
+  <title>La pena di morte — Giustizia, vita e diritti</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <div class="page-loader" id="loader">
+    <span class="loader-mark">L.</span>
+    <span class="loader-line"></span>
+  </div>
+
+  <div class="progress-track">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+
+  <header class="topbar">
+    <a href="#inizio" class="brand">L<span>.</span></a>
+    <span class="topbar-label">DOCUMENTARIO INTERATTIVO <span>·</span> 2026</span>
+    <button class="menu-toggle" id="menuToggle" aria-label="Apri navigazione">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <nav class="side-nav" id="sideNav" aria-label="Navigazione principale">
+    <span class="nav-caption">ESPLORA IL TEMA</span>
+    <a href="#inizio" class="nav-link active"><span>00</span> Introduzione</a>
+    <a href="#storia" class="nav-link"><span>01</span> La storia</a>
+    <a href="#mondo" class="nav-link"><span>02</span> Nel mondo</a>
+    <a href="#favore" class="nav-link"><span>03</span> A favore</a>
+    <a href="#contro" class="nav-link"><span>04</span> Contro</a>
+    <a href="#italia" class="nav-link"><span>05</span> Italia ed Europa</a>
+    <a href="#alternative" class="nav-link"><span>06</span> Le alternative</a>
+    <a href="#riflessione" class="nav-link"><span>07</span> La riflessione</a>
+    <div class="nav-bottom">
+      <span>GIUSTIZIA · VITA · DIRITTI</span>
+      <span class="nav-current" id="navCurrent">00 / 07</span>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- 00 INTRODUZIONE -->
+    <section class="hero section" id="inizio">
+      <div class="hero-image"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span class="eyebrow-line"></span> UN DOCUMENTARIO SULLA GIUSTIZIA</p>
+        <p class="hero-small-title">IL DIRITTO DI TOGLIERE LA VITA</p>
+        <h1>LA PENA<br>DI <em>MORTE.</em></h1>
+        <p class="hero-description">Giustizia, punizione e diritto alla vita.<br>Un tema che divide il mondo e interroga la coscienza.</p>
+        <a href="#definizione" class="discover-link">
+          <span>INIZIA IL PERCORSO</span>
+          <span class="discover-arrow">↓</span>
+        </a>
+      </div>
+      <div class="hero-side-note">GIUSTIZIA / VITA / DIRITTI</div>
+      <div class="hero-number">01 — 08</div>
+    </section>
+
+    <section class="section intro-section" id="definizione">
+      <div class="section-inner">
+        <div class="section-heading reveal">
+          <span class="section-index">00 / INTRODUZIONE</span>
+          <span class="section-kicker">IL PUNTO DI PARTENZA</span>
+        </div>
+        <div class="intro-grid">
+          <div class="intro-title reveal">
+            <h2>Che cos'è la<br><em>pena capitale?</em></h2>
+          </div>
+          <div class="intro-copy reveal">
+            <p class="lead">La pena di morte, chiamata anche pena capitale, è una sanzione penale che consiste nella privazione della vita di una persona condannata per aver commesso un reato considerato particolarmente grave.</p>
+            <p>Viene applicata dallo Stato attraverso un procedimento giudiziario e rappresenta la punizione più estrema prevista da un ordinamento giuridico.</p>
+            <p>Nei Paesi in cui è ancora in vigore, può essere prevista per reati come omicidio aggravato, terrorismo con vittime, alto tradimento e, in alcuni ordinamenti, traffico di droga.</p>
+          </div>
+        </div>
+        <div class="question-banner reveal">
+          <span>LA DOMANDA AL CENTRO DEL DIBATTITO</span>
+          <p>Può lo Stato decidere<br>chi ha il diritto di vivere?</p>
+          <span class="question-mark">?</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 STORIA -->
+    <section class="section history-section" id="storia">
+      <div class="section-inner">
+        <div class="section-heading reveal">
+          <span class="section-index">01 / LA STORIA</span>
+          <span class="section-kicker">DAL PASSATO AL PRESENTE</span>
+        </div>
+        <div class="section-title-block reveal">
+          <h2>Una punizione<br><em>antica quanto la storia.</em></h2>
+          <p>Il concetto di giustizia non è rimasto immutato: è cambiato insieme alle società e ai loro valori.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <span class="timeline-date">ANTICHITÀ</span>
+            <div class="timeline-content">
+              <h3>Le prime civiltà</h3>
+              <p>La pena di morte era già utilizzata nelle civiltà egizia, greca e romana. Poteva essere applicata non solo per omicidi, ma anche per furti, tradimenti e ribellioni.</p>
+            </div>
+            <span class="timeline-dot"></span>
+          </article>
+          <article class="timeline-item reveal">
+            <span class="timeline-date">MEDIOEVO</span>
+            <div class="timeline-content">
+              <h3>Una punizione pubblica</h3>
+              <p>Le esecuzioni erano spesso pubbliche e avevano anche una funzione intimidatoria: servivano a spaventare la popolazione e a scoraggiare altri reati.</p>
+            </div>
+            <span class="timeline-dot"></span>
+          </article>
+          <article class="timeline-item highlight reveal">
+            <span class="timeline-date">1764</span>
+            <div class="timeline-content">
+              <h3>Cesare Beccaria</h3>
+              <p>Con <em>Dei delitti e delle pene</em>, Beccaria criticò la pena di morte e la tortura. Sosteneva che la pena dovesse prevenire i reati, non soddisfare la vendetta.</p>
+              <span class="timeline-quote">«La certezza della pena è più importante della sua crudeltà.»</span>
+            </div>
+            <span class="timeline-dot"></span>
+          </article>
+          <article class="timeline-item reveal">
+            <span class="timeline-date">XIX–XX SECOLO</span>
+            <div class="timeline-content">
+              <h3>Il cambiamento</h3>
+              <p>Tra Ottocento e Novecento molti Stati iniziarono ad abolire la pena capitale. Dopo la Seconda guerra mondiale, la tutela dei diritti umani assunse un ruolo centrale.</p>
+            </div>
+            <span class="timeline-dot"></span>
+          </article>
+          <article class="timeline-item reveal">
+            <span class="timeline-date">OGGI</span>
+            <div class="timeline-content">
+              <h3>Un dibattito ancora aperto</h3>
+              <p>Il numero di Paesi abolizionisti è cresciuto, ma in alcune parti del mondo la pena di morte continua a essere applicata.</p>
+            </div>
+            <span class="timeline-dot"></span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 MONDO -->
+    <section class="section world-section" id="mondo">
+      <div class="section-inner">
+        <div class="section-heading reveal">
+          <span class="section-index">02 / NEL MONDO</span>
+          <span class="section-kicker">UNA REALTÀ DIVISA</span>
+        </div>
+        <div class="section-title-block reveal">
+          <h2>Un mondo,<br><em>due direzioni.</em></h2>
+          <p>La pena capitale non è stata abolita ovunque. Le leggi e la loro applicazione cambiano molto da Paese a Paese.</p>
+        </div>
+
+        <div class="stats-grid reveal">
+          <div class="stat-card">
+            <span class="stat-number" data-count="113">0</span>
+            <span class="stat-label">Paesi che l'hanno abolita completamente</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number" data-count="9">0</span>
+            <span class="stat-label">Paesi che l'hanno abolita per i reati ordinari</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number" data-count="23">0</span>
+            <span class="stat-label">Paesi che non la applicano da molti anni</span>
+          </div>
+          <div class="stat-card gold-card">
+            <span class="stat-number" data-count="54">0</span>
+            <span class="stat-label">Paesi che la mantengono nella legislazione</span>
+          </div>
+        </div>
+        <p class="source-note reveal">Dati Amnesty International, fine 2025. Le categorie descrivono lo stato della pena di morte nella legge e nella pratica.</p>
+
+        <div class="world-bottom">
+          <div class="world-copy reveal">
+            <span class="mini-label">IL DATO CHE FA RIFLETTERE</span>
+            <h3>Almeno <em>2.707</em></h3>
+            <p>esecuzioni registrate nel 2025 in 17 Paesi, secondo Amnesty International. Il dato non comprende le migliaia di esecuzioni che si ritiene siano avvenute in Cina.</p>
+          </div>
+          <div class="country-panel reveal">
+            <span class="mini-label">ALCUNI PAESI CHE LA MANTENGONO</span>
+            <div class="country-list">
+              <span>Iran</span><span>Arabia Saudita</span>
+              <span>Stati Uniti</span><span>Yemen</span>
+              <span>Somalia</span><span>Cina</span>
+            </div>
+            <p class="small-note">Negli Stati Uniti è prevista solo in alcuni Stati e a livello federale. In Cina le esecuzioni sono mantenute segrete e i dati pubblici non sono completi.</p>
+          </div>
+        </div>
+        <div class="world-conclusion reveal">
+          <span>IL CONTRASTO</span>
+          <p>Il percorso verso l'abolizione mondiale è cresciuto, ma non è ancora concluso.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 A FAVORE -->
+    <section class="section arguments-section favor-section" id="favore">
+      <div class="section-inner">
+        <div class="section-heading reveal">
+          <span class="section-index">03 / LE ARGOMENTAZIONI</span>
+          <span class="section-kicker">IL PUNTO DI VISTA FAVOREVOLE</span>
+        </div>
+        <div class="section-title-block reveal">
+          <h2>Perché alcuni<br><em>la sostengono?</em></h2>
+          <p>Chi è favorevole considera la pena capitale una forma di giustizia necessaria nei confronti dei crimini più gravi.</p>
+        </div>
+
+        <div class="argument-grid">
+          <article class="argument-card reveal">
+            <span class="argument-number">01</span>
+            <span class="argument-symbol">⚖</span>
+            <h3>Giustizia per le vittime</h3>
+            <p>Secondo i sostenitori, chi commette un omicidio particolarmente grave dovrebbe ricevere una punizione proporzionata alla gravità del crimine.</p>
+          </article>
+          <article class="argument-card reveal">
+            <span class="argument-number">02</span>
+            <span class="argument-symbol">◇</span>
+            <h3>Protezione della società</h3>
+            <p>La pena capitale impedirebbe definitivamente a una persona responsabile di crimini molto gravi di commettere altri reati.</p>
+          </article>
+          <article class="argument-card reveal">
+            <span class="argument-number">03</span>
+            <span class="argument-symbol">!</span>
+            <h3>Effetto deterrente</h3>
+            <p>Secondo questa teoria, la possibilità di ricevere la pena di morte potrebbe scoraggiare i potenziali criminali dal commettere reati gravi.</p>
+          </article>
+          <article class="argument-card reveal">
+            <span class="argument-number">04</span>
+            <span class="argument-symbol">○</span>
+            <h3>Le famiglie delle vittime</h3>
+            <p>Alcuni familiari ritengono che la condanna a morte del responsabile possa rappresentare una forma di giustizia. Altri, invece, preferiscono soluzioni diverse.</p>
+          </article>
+        </div>
+        <div class="debate-note reveal">
+          <span>UN ELEMENTO DA CONSIDERARE</span>
+          <p>Non esistono prove scientifiche conclusive che dimostrino che la pena di morte riduca gli omicidi più dell'ergastolo o di altre pene detentive.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 CONTRO -->
+    <section class="section arguments-section against-section" id="contro">
+      <div class="section-inner">
+        <div class="section-heading reveal">
+          <span class="section-index">04 / LE ARGOMENTAZIONI</span>
+          <span class="section-kicker">IL PUNTO DI VISTA CONTRARIO</span>
+        </div>
+        <div class="section-title-block reveal">
+          <h2>Perché molti<br><em>la rifiutano?</em></h2>
+          <p>Le critiche riguardano soprattutto i diritti umani, il rischio di errore e il ruolo che dovrebbe avere la giustizia.</p>
+        </div>
+
+        <div class="counter-list">
+          <article class="counter-item reveal">
+            <span class="counter-index">01</span>
+            <div><h3>Il rischio di condannare un innocente</h3><p>Testimonianze false, errori nelle indagini, prove interpretate male e difese insufficienti possono portare a una condanna ingiusta. Una volta eseguita, la pena non può essere corretta.</p></div>
+            <span class="counter-mark">!</span>
+          </article>
+          <article class="counter-item reveal">
+            <span class="counter-index">02</span>
+            <div><h3>Il diritto alla vita</h3><p>La Dichiarazione universale dei diritti umani riconosce a ogni individuo il diritto alla vita. Secondo i contrari, lo Stato dovrebbe proteggere questo diritto.</p></div>
+            <span class="counter-mark">✳</span>
+          </article>
+          <article class="counter-item reveal">
+            <span class="counter-index">03</span>
+            <div><h3>La mancanza di rieducazione</h3><p>La pena di morte elimina ogni possibilità di cambiamento. La detenzione, invece, può permettere di riflettere sui propri comportamenti e, quando possibile, di recuperare.</p></div>
+            <span class="counter-mark">↗</span>
+          </article>
+          <article class="counter-item reveal">
+            <span class="counter-index">04</span>
+            <div><h3>Le disuguaglianze sociali</h3><p>Le persone con meno risorse economiche possono avere maggiori difficoltà a ottenere una difesa legale adeguata rispetto a chi può permettersi avvocati e consulenti esperti.</p></div>
+            <span class="counter-mark">≠</span>
+          </article>
+          <article class="counter-item reveal">
+            <span class="counter-index">05</span>
+            <div><h3>Giustizia o vendetta?</h3><p>La giustizia dovrebbe basarsi su leggi, prove e processi equi. Secondo i contrari, la pena capitale rischia di trasformare la punizione in una forma di vendetta autorizzata dallo Stato.</p></div>
+            <span class="counter-mark">?</span>
+          </article>
+        </div>
+
+        <div class="quote-block reveal">
+          <span class="quote-mark">“</span>
+          <p>Un errore giudiziario può essere corretto. Una vita perduta non può essere restituita.</p>
+          <span class="quote-caption">IL PROBLEMA DELL'IRREVERSIBILITÀ</span>
+        </div>
+
+        <div class="interactive-debate reveal">
+          <div class="debate-heading">
+            <span class="mini-label">CONFRONTO INTERATTIVO</span>
+            <h3>Due visioni della giustizia.</h3>
+            <p>Seleziona una prospettiva per esplorarne i principali argomenti.</p>
+          </div>
+          <div class="debate-tabs">
+            <button class="debate-tab active" data-tab="pro">A favore</button>
+            <button class="debate-tab" data-tab="con">Contrari</button>
+          </div>
+          <div class="debate-content" id="debateContent">
+            <span class="debate-content-label">LA POSIZIONE FAVOREVOLE</span>
+            <h4>La pena più severa per i crimini più gravi.</h4>
+            <p>Chi la sostiene richiama la proporzionalità della punizione, la sicurezza pubblica e la possibilità di scoraggiare i reati più gravi.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 ITALIA ED EUROPA -->
+    <section class="section italy-section" id="italia">
+      <div class="section-inner">
+        <div class="section-heading reveal">
+          <span class="section-index">05 / ITALIA ED EUROPA</span>
+          <span class="section-kicker">IL QUADRO GIURIDICO</span>
+        </div>
+        <div class="section-title-block reveal">
+          <h2>Una scelta<br><em>di civiltà.</em></h2>
+          <p>In Italia e nella maggior parte dell'Europa la pena capitale è stata abolita e il diritto alla vita è al centro dei principi giuridici.</p>
+        </div>
+
+        <div class="constitution-card reveal">
+          <div class="constitution-top">
+            <span>LA COSTITUZIONE ITALIANA</span>
+            <span>ARTICOLO 27</span>
+          </div>
+          <div class="constitution-body">
+            <span class="big-quote">“</span>
+            <blockquote>Le pene non possono consistere in trattamenti contrari al senso di umanità e devono tendere alla rieducazione del condannato. <em>Non è ammessa la pena di morte.</em></blockquote>
+          </div>
+          <div class="constitution-bottom">REPUBBLICA ITALIANA · 1948</div>
+        </div>
+
+        <div class="italy-columns">
+          <div class="italy-column reveal">
+            <span class="mini-label">ITALIA</span>
+            <h3>L'abolizione definitiva</h3>
+            <p>La Costituzione entrò in vigore nel 1948. Inizialmente prevedeva un'eccezione per i casi stabiliti dalle leggi militari di guerra.</p>
+            <p>Questa eccezione venne eliminata definitivamente nel 2007 con la legge costituzionale n. 1 del 2 ottobre.</p>
+          </div>
+          <div class="italy-column reveal">
+            <span class="mini-label">EUROPA</span>
+            <h3>La tutela dei diritti</h3>
+            <p>Il Consiglio d'Europa ha contribuito all'abolizione attraverso i protocolli aggiuntivi alla Convenzione europea dei diritti dell'uomo.</p>
+            <ul class="protocol-list">
+              <li><span>PROTOCOLLO N. 6</span> Abolizione in tempo di pace.</li>
+              <li><span>PROTOCOLLO N. 13</span> Abolizione in ogni circostanza.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="europe-note reveal">
+          <span class="mini-label">UN'UNICA ECCEZIONE EUROPEA</span>
+          <p>La Bielorussia rimane l'unico Paese europeo che continua ad applicare la pena di morte, pur non essendo membro del Consiglio d'Europa.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 ALTERNATIVE -->
+    <section class="section alternatives-section" id="alternative">
+      <div class="section-inner">
+        <div class="section-heading reveal">
+          <span class="section-index">06 / LE ALTERNATIVE</span>
+          <span class="section-kicker">OLTRE LA PENA CAPITALE</span>
+        </div>
+        <div class="section-title-block reveal">
+          <h2>Punire senza<br><em>togliere la vita.</em></h2>
+          <p>L'abolizione della pena di morte non significa lasciare impuniti i responsabili dei reati.</p>
+        </div>
+
+        <div class="alternative-grid">
+          <article class="alternative-card reveal">
+            <span class="alternative-number">01</span>
+            <div class="alternative-icon">⚖</div>
+            <h3>L'ergastolo</h3>
+            <p>Una pena detentiva che prevede la permanenza in carcere a tempo indeterminato, secondo le condizioni stabilite dalla legge.</p>
+          </article>
+          <article class="alternative-card reveal">
+            <span class="alternative-number">02</span>
+            <div class="alternative-icon">▤</div>
+            <h3>La detenzione a lungo termine</h3>
+            <p>Permette di tenere in carcere persone considerate pericolose per la società, proteggendo la popolazione.</p>
+          </article>
+          <article class="alternative-card reveal">
+            <span class="alternative-number">03</span>
+            <div class="alternative-icon">↗</div>
+            <h3>La rieducazione</h3>
+            <p>Attraverso studio, formazione e attività lavorative, il detenuto può cercare di cambiare il proprio comportamento.</p>
+          </article>
+        </div>
+
+        <div class="alternative-conclusion reveal">
+          <span>IL PRINCIPIO</span>
+          <p>La sfida è conciliare la sicurezza della società con il rispetto dei diritti fondamentali.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 RIFLESSIONE -->
+    <section class="section final-section" id="riflessione">
+      <div class="final-background"></div>
+      <div class="final-overlay"></div>
+      <div class="final-content">
+        <span class="section-index reveal">07 / LA RIFLESSIONE FINALE</span>
+        <p class="final-pretitle reveal">DOPO AVER CONOSCIUTO LE DUE POSIZIONI</p>
+        <h2 class="reveal">Che cos'è<br>davvero <em>giustizia?</em></h2>
+        <p class="final-description reveal">La pena di morte è una delle questioni più complesse del nostro tempo. Tra il diritto delle vittime, la sicurezza della società e il rispetto della vita, non esiste una risposta semplice.</p>
+
+        <div class="reflection-box reveal">
+          <span>ORA TOCCA A TE</span>
+          <h3>Quale posizione ritieni più convincente?</h3>
+          <p>Non esiste una risposta da selezionare per forza. Questo spazio serve a riflettere sugli argomenti presentati.</p>
+          <div class="reflection-options">
+            <button class="reflection-choice" data-choice="favorevole">Sono favorevole</button>
+            <button class="reflection-choice" data-choice="contrario">Sono contrario</button>
+            <button class="reflection-choice" data-choice="incerto">Non ho ancora una posizione</button>
+          </div>
+          <div class="reflection-result" id="reflectionResult" aria-live="polite"></div>
+        </div>
+
+        <div class="final-ending reveal">
+          <span class="final-line"></span>
+          <p>GIUSTIZIA <span>·</span> VITA <span>·</span> DIRITTI</p>
+          <h3>La riflessione<br>continua.</h3>
+          <a href="#inizio" class="back-top">TORNA ALL'INIZIO ↑</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <span>LA PENA DI MORTE</span>
+    <span>DOCUMENTARIO INTERATTIVO · 2026</span>
+    <a href="#inizio">TORNA SU ↑</a>
+  </footer>
+
+</body>
+</html>
