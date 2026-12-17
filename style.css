@@ -1558,3 +1558,52 @@ main {
     transition-duration: .01ms !important;
   }
 }
+
+/* =====================================
+   MIGLIORAMENTO LEGGIBILITÀ TESTI
+   ===================================== */
+
+/* Testi descrittivi principali */
+.section-title-block > p,
+.intro-copy p,
+.timeline-content p,
+.world-copy p,
+.country-panel p,
+.argument-card p,
+.debate-note p,
+.counter-item p,
+.debate-heading p,
+.debate-content p,
+.italy-column p,
+.protocol-list li,
+.europe-note p,
+.alternative-card p,
+.final-description,
+.reflection-box > p {
+    font-size: 16px;
+    line-height: 1.85;
+}
+
+/* Testi secondari */
+.stat-label,
+.source-note,
+.small-note,
+.timeline-quote {
+    font-size: 14px;
+}
+
+/* Pulsanti e interazione */
+.debate-tab,
+.reflection-choice {
+    font-size: 13px;
+}
+
+/* Navigazione laterale */
+.nav-link {
+    font-size: 13px;
+}
+
+/* Testo introduttivo in evidenza */
+.intro-copy .lead {
+    font-size: 22px;
+}
